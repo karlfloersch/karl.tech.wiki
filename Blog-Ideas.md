@@ -20,4 +20,4 @@
 * IPFS in 101 Words
 * Solidity in 101 Words
 * Bitcoin in 101 Words
-* Personal Technical Debt
+* Personal Technical Debt: Keeping your mind fresh and staying relevant
