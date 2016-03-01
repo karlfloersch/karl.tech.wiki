@@ -20,3 +20,4 @@
 * IPFS in 101 Words
 * Solidity in 101 Words
 * Bitcoin in 101 Words
+* Personal Technical Debt
