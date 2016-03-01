@@ -13,6 +13,7 @@
 
 
 ## Potential [general]:
+* What are testnets in Ethereum?
 * Favorite Podcast summaries
 * Using crypto as autonomous robot dopamine
 * What it means to be a "Dapp" developer
