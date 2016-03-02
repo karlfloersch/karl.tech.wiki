@@ -13,7 +13,7 @@
 
 
 ## Potential [general]:
-* What is a decentralized application?
+* Decentralized Application Architecture: A Web Developer's Perspective
 * What are testnets in Ethereum?
 * Favorite Podcast summaries
 * Using crypto as autonomous robot dopamine
