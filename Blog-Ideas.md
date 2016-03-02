@@ -13,6 +13,7 @@
 
 
 ## Potential [general]:
+* What is a decentralized application?
 * What are testnets in Ethereum?
 * Favorite Podcast summaries
 * Using crypto as autonomous robot dopamine
