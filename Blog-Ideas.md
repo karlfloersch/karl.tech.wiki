@@ -1,6 +1,6 @@
 ## Completed Blog Topics:
 * Ethereum in 101 words [https://karl.tech/ethereum-in-100-words/]
-
+* Decentralized Application Architecture: A Web Developer's Perspective [broke it into https://karl.tech/why-build-dapps/ and https://karl.tech/simple-dapp-architecture/]
 ## Potential [technical]:
 
 * Setting up Ethereum TestNet/TestRPC
@@ -13,7 +13,6 @@
 
 
 ## Potential [general]:
-* Decentralized Application Architecture: A Web Developer's Perspective
 * What are testnets in Ethereum?
 * Favorite Podcast summaries
 * Using crypto as autonomous robot dopamine
