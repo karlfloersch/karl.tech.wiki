@@ -11,7 +11,7 @@
 * Hello world Solidity contract explained
 * React, Redux, and Solidity Smart Contracts
 * Truffle + IPFS Example Project
-* Bigchain DB overview
+* Bigchain DB: An outsider's overview
 
 
 ## Potential [general]:
