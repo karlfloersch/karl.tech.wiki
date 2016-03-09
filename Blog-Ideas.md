@@ -10,7 +10,8 @@
 * Getting started with Embark
 * Hello world Solidity contract explained
 * React, Redux, and Solidity Smart Contracts
-* Truffle + IPFS Example Project 
+* Truffle + IPFS Example Project
+* Bigchain DB overview
 
 
 ## Potential [general]:
