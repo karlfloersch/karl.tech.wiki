@@ -24,3 +24,4 @@
 * Bitcoin in 101 Words
 * Personal Technical Debt: Keeping your mind fresh and staying relevant
 * Importance of identity management
+* What is a DAO
