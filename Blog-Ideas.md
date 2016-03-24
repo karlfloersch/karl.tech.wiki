@@ -1,6 +1,8 @@
 ## Completed Blog Topics:
 * Ethereum in 101 words [https://karl.tech/ethereum-in-100-words/]
 * Decentralized Application Architecture: A Web Developer's Perspective [broke it into https://karl.tech/why-build-dapps/ and https://karl.tech/simple-dapp-architecture/]
+* Owning Your Identity [covered mostly here: https://medium.com/@ConsenSys/a-lifestyle-revolution-enabling-professional-self-determination-abf4741a3680]
+* Essential dapp tools [https://karl.tech/5-essential-ethereum-dapp-tools/]
 
 
 ## Potential [technical]:
@@ -24,4 +26,3 @@
 * Bitcoin in 101 Words
 * DAO in 101 Words
 * Personal Technical Debt: Keeping your mind fresh and staying relevant
-* Owning Your Identity
