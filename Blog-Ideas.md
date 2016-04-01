@@ -14,7 +14,7 @@
 * React, Redux, and Solidity Smart Contracts
 * Truffle + IPFS Example Project
 * BigchainDB: An outsider's overview
-
+* Token Standards on Ethereum
 
 ## Potential [general]:
 * What are testnets in Ethereum?
