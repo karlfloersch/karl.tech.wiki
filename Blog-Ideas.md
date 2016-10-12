@@ -9,7 +9,7 @@
 * Setting up Ethereum TestNet/TestRPC
 * Web3 overview
 * Getting started with Truffle
-* Getting started with Embark
+* ~Getting started with Embark~
 * Hello world Solidity contract explained
 * React, Redux, and Solidity Smart Contracts
 * Truffle + IPFS Example Project
