@@ -6,7 +6,7 @@
 
 
 ## Potential [technical]:
-* Setting up Ethereum TestNet/TestRPC
+* 
 * Web3 overview
 * Getting started with Truffle
 * ~~Getting started with Embark~~
@@ -15,11 +15,11 @@
 * Truffle + IPFS Example Project
 * BigchainDB: An outsider's overview
 * Token Standards on Ethereum
+* ~~Setting up Ethereum TestNet/TestRPC~~
 
 ## Potential [general]:
-* What are testnets in Ethereum?
 * Favorite Podcast summaries
-* Using crypto as autonomous robot dopamine
+* ~~Using crypto as autonomous robot dopamine~~
 * What it means to be a "Dapp" developer
 * IPFS in 101 Words
 * Solidity in 101 Words
